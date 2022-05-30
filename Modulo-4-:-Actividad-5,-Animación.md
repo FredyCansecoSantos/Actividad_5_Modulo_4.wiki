@@ -202,3 +202,14 @@ def main():
 if __name__ == '__main__':
     main()
 ```
+
+## Ejecución del código
+
+![3](https://user-images.githubusercontent.com/100893800/171058755-95d8ec19-be10-46d0-bcf8-c500375ce384.png)
+
+
+![4](https://user-images.githubusercontent.com/100893800/171058780-ec7299f1-15c0-4e59-8c74-a07655fb2ccb.png)
+
+## Enlace a video demostrativo:
+
+https://youtu.be/G_AL_vK0qbA
