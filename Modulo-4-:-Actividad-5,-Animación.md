@@ -3,7 +3,7 @@
 el objetivo es crear un juego para que mediante la raspberry se pueda jugar en una animación de 800x600 pixeles, donde el objeto a animar se desplaza a lo largo y ancho de la pantalla de juego. Se deberá cambiar el objeto de animación, es decir, no usar la imagen chimp y sustituirla por otra de 54x79 pixeles. Además debe cambiar los efectos sonoros del juego. Deberá agregar un icono en el escritorio para su acceso usando un script.
 
 ## Descripción del código
-Se comienza por construir las clases que constituirán a los objetos de nuestro juego, en este caso definimos a dos, lo cuales serán un fantasma tomado del videojuego de Pac-man y a Pac-man, también dentro de cada clase creada definimos cada una de las acciones que nuestros objetos realizarán, para el caso de Pac-man fue programado para seguir la misma dirección del puntero del ratón, y en dado caso de dar un click con el mouse justo encima del fantasma emitirá un sonido de golpe, además de que este hará girar al fantasma. Para el caso del fantasma se programa de una manera en la que se moverá siguiendo un patrón un poco difícil de decifrar para que precisamente no podamos comerlo con Pac-man, este fantasma al ser comido por Pac-man emitirá un sonido. Posteriormente en nuestro main se incializarán todas las variables necesarias y se procede a crear al fondo.
+Se comienza por construir las clases que constituirán a los objetos de nuestro juego, en este caso definimos a dos, lo cuales serán un fantasma tomado del videojuego de Pac-man y a Pac-man, también dentro de cada clase creada definimos cada una de las acciones que nuestros objetos realizarán, para el caso de Pac-man fue programado para seguir la misma dirección del puntero del ratón, y en dado caso de dar un click con el mouse justo encima del fantasma emitirá un sonido de golpe, además de que este hará girar al fantasma. Para el caso del fantasma se programa de una manera en la que se moverá siguiendo un patrón un poco difícil de decifrar para que precisamente no podamos comerlo con Pac-man, este fantasma al ser comido por Pac-man emitirá un sonido. Posteriormente en nuestro main se incializarán todas las variables necesarias y se procede a crear el fondo.
 
 ```c
 #Import Modules
@@ -225,9 +225,11 @@ python MOD4_Act_5.py
 
 ## Ejecución del código
 Para poder ejecutar correctamente el juego debemos de tener todos los archivos necesarios dentro de una misma carpeta, puesto que al faltar alguno podemos hacer que los errores nos salten en la terminal.
+
 ![1](https://user-images.githubusercontent.com/100893800/171061494-118de91e-6fd1-4681-a9ba-138243944c43.png)
 
 Podemos observar en las siguientes imagenes como al ejecutarse nuestro programa tenemos a Pac-man y a un fantasma interactuando cada que lo "comemos".
+
 ![3](https://user-images.githubusercontent.com/100893800/171058755-95d8ec19-be10-46d0-bcf8-c500375ce384.png)
 ![4](https://user-images.githubusercontent.com/100893800/171058780-ec7299f1-15c0-4e59-8c74-a07655fb2ccb.png)
 
